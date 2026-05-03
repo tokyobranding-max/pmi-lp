@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210">
+  <rect x="30" y="45" width="180" height="120" rx="10" fill="#fff8e9"/>
+  <text x="120" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="800" fill="#5a7580">従来のDD</text>
+  <g fill="#a8b0b1"><circle cx="80" cy="85" r="10"/><circle cx="125" cy="110" r="10"/><circle cx="165" cy="82" r="10"/><circle cx="102" cy="140" r="10"/></g>
+  <g fill="#6854c8"><circle cx="128" cy="75" r="10"/><circle cx="168" cy="138" r="10"/></g>
+  <path d="M235 105h54" stroke="#9bd6cd" stroke-width="14" stroke-linecap="round"/><path d="m285 82 28 23-28 23z" fill="#9bd6cd"/>
+  <rect x="322" y="45" width="180" height="120" rx="10" fill="#f6fbfb"/>
+  <text x="412" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="800" fill="#093b4a">Pre<tspan fill="#f05a16">PMI</tspan></text>
+  <g stroke="#9bd6cd" stroke-width="3"><path d="M366 70 420 100 468 75 455 140 388 150z"/><path d="M366 70 388 150M420 100l35 40M468 75l-80 75"/></g>
+  <g><circle cx="366" cy="70" r="10" fill="#11a995"/><circle cx="420" cy="100" r="10" fill="#11a995"/><circle cx="468" cy="75" r="10" fill="#f7c75d"/><circle cx="455" cy="140" r="10" fill="#6854c8"/><circle cx="388" cy="150" r="10" fill="#f05a16"/></g>
+</svg>
